@@ -12,4 +12,4 @@ In order not to have images overriding each other, place the images according to
 
 You got flag :) The naming convention information is useful for your next challenge.
 
-Flag{Y@udIdF@NST1cRec9n}
+Flag: {Y@udIdF@NST1cRec9n}
