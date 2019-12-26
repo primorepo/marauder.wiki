@@ -1,1 +1,1 @@
-Welcome to the MONSTA wiki!
+Welcome to the Marauders wiki!
